@@ -1,5 +1,6 @@
 # Cadence ⏱ — cron expressions, explained
 
+[![CI](https://github.com/monsefknk/Cadence/actions/workflows/ci.yml/badge.svg)](https://github.com/monsefknk/Cadence/actions/workflows/ci.yml)
 ![Swift 6](https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white)
 ![macOS & Linux](https://img.shields.io/badge/platform-macOS%20%7C%20Linux-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
